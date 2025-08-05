@@ -1,0 +1,29 @@
+
+<html>
+<head>
+  <title>College Event Registration</title>
+  <link rel="stylesheet" href="/static/style5.css">
+</head>
+<body>
+  <h1>College Fest 2025 </h1>
+  <p>Date: August 10, 2025</p>
+  <p>Venue: College Auditorium</p>
+  <h2>Event Registration</h2>
+ <form action="http://127.0.0.1:5000/register" method="POST">
+
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+    <label>Choose Event:</label><br>
+    <select name="event">
+      <option>Dance</option>
+      <option>Singing</option>
+      <option>Gaming</option>
+      <option>Workshop</option>
+      <option>Seminar</option>
+    </select><br><br>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
